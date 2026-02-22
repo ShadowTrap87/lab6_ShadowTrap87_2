@@ -1,0 +1,9 @@
+"""
+Program Name: Shopping Cart
+Author: Kennett Aguilar-Zaldana
+Purpose: Simulates a shopping cart system by using a dictionary to store the items
+and amount. The user should be able to add items and their amount, view the cart, 
+and checkout using a while loop.
+Starter Code: None
+Date: 02/21/26
+"""
