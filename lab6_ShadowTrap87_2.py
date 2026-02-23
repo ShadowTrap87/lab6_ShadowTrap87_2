@@ -32,3 +32,14 @@ while choice != "checkout":
             for item in cart:
                 print (item + ":", cart[item])
             print ("---------------")
+
+    #Checkout
+    elif choice == "checkout":
+        print ("-- Final Cart --")
+        if not cart:
+            print ("Your cart is empty")
+        else:
+            for item in cart:
+                print (item + ":", cart[item])
+        print ("-----------------")
+        print ("\n Thank you for shopping")
