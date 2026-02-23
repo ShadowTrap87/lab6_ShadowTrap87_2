@@ -9,3 +9,8 @@ Date: 02/21/26
 """
 
 cart = {}
+
+#Intro
+print ("Welcome to the store!")
+print ("Enter an item, or type 'view' to see your cart, or type 'remove' to delete " \
+"items, or 'checkout' to finish.")
