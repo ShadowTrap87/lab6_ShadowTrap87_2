@@ -14,7 +14,7 @@ choice = ""
 
 #Intro
 print ("Welcome to the store!")
-print ("Enter an item, or type 'view' to see your cart, or type 'remove' to delete " \
+print ("Enter an item, or type 'view' to see your cart, or type 'remove' to delete "
 "items, or 'checkout' to finish.")
 
 
@@ -22,3 +22,13 @@ while choice != "checkout":
 
     #Adding Items
     choice = input("\nWhat would you like? ")
+
+    #View Cart
+    if choice == "view":
+        if not cart:
+            print ("Your cart is empty.")
+        else:
+            print ("-- YOUR CART --")
+            for item in cart:
+                print (item + ":", cart[item])
+            print ("---------------")
