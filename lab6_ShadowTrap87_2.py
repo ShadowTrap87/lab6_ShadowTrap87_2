@@ -7,3 +7,5 @@ and checkout using a while loop.
 Starter Code: None
 Date: 02/21/26
 """
+
+cart = {}
