@@ -14,8 +14,7 @@ choice = ""
 
 #Intro
 print ("Welcome to the store!")
-print ("Enter an item, or type 'view' to see your cart, or type 'remove' to delete "
-"items, or 'checkout' to finish.")
+print ("Enter an item, or type 'view' to see your cart, or 'checkout' to finish.")
 
 
 while choice != "checkout":
@@ -43,3 +42,12 @@ while choice != "checkout":
                 print (item + ":", cart[item])
         print ("-----------------")
         print ("\n Thank you for shopping")
+
+    #Item Quantity
+    else:
+        quantity = int(input("How many? "))
+        if choice in cart:
+            cart[choice] += quantity
+        else:
+            cart[choice] = quantity
+        print (">", quantity, "x", choice, "added to cart.")
